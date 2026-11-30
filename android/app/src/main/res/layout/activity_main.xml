@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:padding="12dp">
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="名刺ビューワー" android:textSize="22sp" />
+    <EditText android:id="@+id/searchBox" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="氏名・会社名で検索" android:singleLine="true" />
+    <Button android:id="@+id/transferButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="PCから転送（Wi-Fi）" />
+    <TextView android:id="@+id/countText" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <ListView android:id="@+id/cardList" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" />
+</LinearLayout>

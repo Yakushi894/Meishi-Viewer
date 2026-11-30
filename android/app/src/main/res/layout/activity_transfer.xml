@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:padding="16dp">
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="PC転送サーバーのアドレス" android:textSize="18sp" />
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="例: 192.168.1.10:8080 または http://192.168.1.10:8080" />
+    <EditText android:id="@+id/serverBox" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="IP:ポート" android:singleLine="true" />
+    <Button android:id="@+id/downloadButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="ダウンロード（上書き転送）" />
+    <TextView android:id="@+id/statusText" android:layout_width="match_parent" android:layout_height="wrap_content" />
+</LinearLayout>
