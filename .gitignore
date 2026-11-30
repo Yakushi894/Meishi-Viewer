@@ -1,0 +1,13 @@
+# Android / Gradle
+android/local.properties
+android/.gradle/
+android/app/build/
+android/build/
+*.apk
+
+# Logs / work files
+build-log.txt
+*.log
+
+# Python
+__pycache__/
