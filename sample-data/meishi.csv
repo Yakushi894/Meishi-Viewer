@@ -1,0 +1,4 @@
+﻿氏名,ふりがな,会社名,部署名,役職名,電話番号,携帯番号,メールアドレス,郵便番号,住所,URL,メモ,画像（表）,画像（裏）
+山田 太郎,やまだ たろう,サンプル商事株式会社,営業部,部長,03-0000-0001,090-0000-0001,yamada@example.invalid,100-0001,東京都千代田区千代田1-1,https://example.invalid,ダミーデータ1,Fore/0001.jpg,Back/0001.jpg
+佐藤 花子,さとう はなこ,テスト工業株式会社,総務部,課長,06-0000-0002,,sato@example.invalid,530-0001,大阪府大阪市北区梅田1-1,,ダミーデータ2,Fore/0002.jpg,
+John Smith,,Example Corp,Sales,Manager,+1-555-0100,,smith@example.invalid,,1 Example St,,,Fore/0003.jpg,Back/0003.jpg
